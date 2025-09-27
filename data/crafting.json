@@ -1,0 +1,1302 @@
+[
+  {
+    "item": "T4_BAG",
+    "ingredients": [
+      {
+        "item": "T4_LEATHER",
+        "quantity": 8
+      },
+      {
+        "item": "T4_CLOTH",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_BAG@1",
+    "ingredients": [
+      {
+        "item": "T4_LEATHER_LEVEL1@1",
+        "quantity": 8
+      },
+      {
+        "item": "T4_CLOTH_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_BAG@2",
+    "ingredients": [
+      {
+        "item": "T4_LEATHER_LEVEL2@2",
+        "quantity": 8
+      },
+      {
+        "item": "T4_CLOTH_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_BAG@3",
+    "ingredients": [
+      {
+        "item": "T4_LEATHER_LEVEL3@3",
+        "quantity": 8
+      },
+      {
+        "item": "T4_CLOTH_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_BAG@4",
+    "ingredients": [
+      {
+        "item": "T4_LEATHER_LEVEL4@4",
+        "quantity": 8
+      },
+      {
+        "item": "T4_CLOTH_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_MAIN_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS",
+        "quantity": 16
+      },
+      {
+        "item": "T4_METALBAR",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_MAIN_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL1@1",
+        "quantity": 16
+      },
+      {
+        "item": "T4_METALBAR_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_MAIN_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL2@2",
+        "quantity": 16
+      },
+      {
+        "item": "T4_METALBAR_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_MAIN_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL3@3",
+        "quantity": 16
+      },
+      {
+        "item": "T4_METALBAR_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_MAIN_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL4@4",
+        "quantity": 16
+      },
+      {
+        "item": "T4_METALBAR_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_GLACIALSTAFF",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_GLACIALSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_GLACIALSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_GLACIALSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T4_2H_GLACIALSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T4_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T4_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_BAG",
+    "ingredients": [
+      {
+        "item": "T5_LEATHER",
+        "quantity": 8
+      },
+      {
+        "item": "T5_CLOTH",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_BAG@1",
+    "ingredients": [
+      {
+        "item": "T5_LEATHER_LEVEL1@1",
+        "quantity": 8
+      },
+      {
+        "item": "T5_CLOTH_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_BAG@2",
+    "ingredients": [
+      {
+        "item": "T5_LEATHER_LEVEL2@2",
+        "quantity": 8
+      },
+      {
+        "item": "T5_CLOTH_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_BAG@3",
+    "ingredients": [
+      {
+        "item": "T5_LEATHER_LEVEL3@3",
+        "quantity": 8
+      },
+      {
+        "item": "T5_CLOTH_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_BAG@4",
+    "ingredients": [
+      {
+        "item": "T5_LEATHER_LEVEL4@4",
+        "quantity": 8
+      },
+      {
+        "item": "T5_CLOTH_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_MAIN_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS",
+        "quantity": 16
+      },
+      {
+        "item": "T5_METALBAR",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_MAIN_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL1@1",
+        "quantity": 16
+      },
+      {
+        "item": "T5_METALBAR_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_MAIN_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL2@2",
+        "quantity": 16
+      },
+      {
+        "item": "T5_METALBAR_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_MAIN_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL3@3",
+        "quantity": 16
+      },
+      {
+        "item": "T5_METALBAR_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_MAIN_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL4@4",
+        "quantity": 16
+      },
+      {
+        "item": "T5_METALBAR_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_GLACIALSTAFF",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_GLACIALSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_GLACIALSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_GLACIALSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T5_2H_GLACIALSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T5_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T5_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_BAG",
+    "ingredients": [
+      {
+        "item": "T6_LEATHER",
+        "quantity": 8
+      },
+      {
+        "item": "T6_CLOTH",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_BAG@1",
+    "ingredients": [
+      {
+        "item": "T6_LEATHER_LEVEL1@1",
+        "quantity": 8
+      },
+      {
+        "item": "T6_CLOTH_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_BAG@2",
+    "ingredients": [
+      {
+        "item": "T6_LEATHER_LEVEL2@2",
+        "quantity": 8
+      },
+      {
+        "item": "T6_CLOTH_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_BAG@3",
+    "ingredients": [
+      {
+        "item": "T6_LEATHER_LEVEL3@3",
+        "quantity": 8
+      },
+      {
+        "item": "T6_CLOTH_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_BAG@4",
+    "ingredients": [
+      {
+        "item": "T6_LEATHER_LEVEL4@4",
+        "quantity": 8
+      },
+      {
+        "item": "T6_CLOTH_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_MAIN_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS",
+        "quantity": 16
+      },
+      {
+        "item": "T6_METALBAR",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_MAIN_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL1@1",
+        "quantity": 16
+      },
+      {
+        "item": "T6_METALBAR_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_MAIN_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL2@2",
+        "quantity": 16
+      },
+      {
+        "item": "T6_METALBAR_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_MAIN_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL3@3",
+        "quantity": 16
+      },
+      {
+        "item": "T6_METALBAR_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_MAIN_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL4@4",
+        "quantity": 16
+      },
+      {
+        "item": "T6_METALBAR_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_GLACIALSTAFF",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_GLACIALSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_GLACIALSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_GLACIALSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T6_2H_GLACIALSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T6_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T6_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_BAG",
+    "ingredients": [
+      {
+        "item": "T7_LEATHER",
+        "quantity": 8
+      },
+      {
+        "item": "T7_CLOTH",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_BAG@1",
+    "ingredients": [
+      {
+        "item": "T7_LEATHER_LEVEL1@1",
+        "quantity": 8
+      },
+      {
+        "item": "T7_CLOTH_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_BAG@2",
+    "ingredients": [
+      {
+        "item": "T7_LEATHER_LEVEL2@2",
+        "quantity": 8
+      },
+      {
+        "item": "T7_CLOTH_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_BAG@3",
+    "ingredients": [
+      {
+        "item": "T7_LEATHER_LEVEL3@3",
+        "quantity": 8
+      },
+      {
+        "item": "T7_CLOTH_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_BAG@4",
+    "ingredients": [
+      {
+        "item": "T7_LEATHER_LEVEL4@4",
+        "quantity": 8
+      },
+      {
+        "item": "T7_CLOTH_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_MAIN_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS",
+        "quantity": 16
+      },
+      {
+        "item": "T7_METALBAR",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_MAIN_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL1@1",
+        "quantity": 16
+      },
+      {
+        "item": "T7_METALBAR_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_MAIN_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL2@2",
+        "quantity": 16
+      },
+      {
+        "item": "T7_METALBAR_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_MAIN_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL3@3",
+        "quantity": 16
+      },
+      {
+        "item": "T7_METALBAR_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_MAIN_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL4@4",
+        "quantity": 16
+      },
+      {
+        "item": "T7_METALBAR_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_GLACIALSTAFF",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_GLACIALSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_GLACIALSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_GLACIALSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T7_2H_GLACIALSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T7_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T7_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_BAG",
+    "ingredients": [
+      {
+        "item": "T8_LEATHER",
+        "quantity": 8
+      },
+      {
+        "item": "T8_CLOTH",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_BAG@1",
+    "ingredients": [
+      {
+        "item": "T8_LEATHER_LEVEL1@1",
+        "quantity": 8
+      },
+      {
+        "item": "T8_CLOTH_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_BAG@2",
+    "ingredients": [
+      {
+        "item": "T8_LEATHER_LEVEL2@2",
+        "quantity": 8
+      },
+      {
+        "item": "T8_CLOTH_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_BAG@3",
+    "ingredients": [
+      {
+        "item": "T8_LEATHER_LEVEL3@3",
+        "quantity": 8
+      },
+      {
+        "item": "T8_CLOTH_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_BAG@4",
+    "ingredients": [
+      {
+        "item": "T8_LEATHER_LEVEL4@4",
+        "quantity": 8
+      },
+      {
+        "item": "T8_CLOTH_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_MAIN_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS",
+        "quantity": 16
+      },
+      {
+        "item": "T8_METALBAR",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_MAIN_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL1@1",
+        "quantity": 16
+      },
+      {
+        "item": "T8_METALBAR_LEVEL1@1",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_MAIN_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL2@2",
+        "quantity": 16
+      },
+      {
+        "item": "T8_METALBAR_LEVEL2@2",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_MAIN_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL3@3",
+        "quantity": 16
+      },
+      {
+        "item": "T8_METALBAR_LEVEL3@3",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_MAIN_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL4@4",
+        "quantity": 16
+      },
+      {
+        "item": "T8_METALBAR_LEVEL4@4",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_FROSTSTAFF",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_FROSTSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_FROSTSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_FROSTSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_FROSTSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_GLACIALSTAFF",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_GLACIALSTAFF@1",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL1@1",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL1@1",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_GLACIALSTAFF@2",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL2@2",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL2@2",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_GLACIALSTAFF@3",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL3@3",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL3@3",
+        "quantity": 12
+      }
+    ]
+  },
+  {
+    "item": "T8_2H_GLACIALSTAFF@4",
+    "ingredients": [
+      {
+        "item": "T8_PLANKS_LEVEL4@4",
+        "quantity": 20
+      },
+      {
+        "item": "T8_METALBAR_LEVEL4@4",
+        "quantity": 12
+      }
+    ]
+  }
+]
